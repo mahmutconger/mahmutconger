@@ -17,6 +17,22 @@
 
 ---
 
+### 🚀 Featured Projects
+
+**Published and in testing**
+
+- **[WalkTalk](https://walktalkk.com)**: Live voice call translation with subtitles. Android in Kotlin, iOS in Swift. Client project, [live on Google Play](https://play.google.com/store/apps/details?id=com.istaps.walktalk2).
+- **[MOOK](https://mookswipe.com)**: Language exchange app built with Kotlin Multiplatform and Compose Multiplatform. Client project, live on Google Play.
+- **[Timofy](https://timofy.site)**: Offline-first, map-based memories app in Kotlin and Jetpack Compose. In closed testing on Google Play.
+
+**Open source**
+
+- **[Gimmer](https://github.com/mahmutconger/Gimmer)**: Workout and nutrition log for Android, built with Jetpack Compose.
+- **[Delivery Tracking Mobile](https://github.com/mahmutconger/Delivery_Tracking_Mobile)** and **[Delivery Ops Console](https://github.com/mahmutconger/Delivery_Tracking_Web)**: A multi-module courier app for Android and its Next.js dispatcher dashboard.
+- **[Çatı Radarı](https://github.com/mahmutconger/suntech-cati-radari)**: Rooftop solar web app built by a hackathon team. I worked on the frontend.
+
+---
+
 ### 🛠️ My Tech Stack
 
 <p align="left">
@@ -63,8 +79,11 @@
 
 ### 📫 Contact Me
 <p align="center">
+   <a href="https://www.mahmutcanconger.com.tr" target="_blank">
+     <img src="https://img.shields.io/badge/Portfolio-315D9B?style=for-the-badge" alt="Portfolio"/>
+   </a>
    <a 
-    href="https://www.linkedin.com/in/mahmut-can-çönger-4305b1299/" target="blank">
+    href="https://www.linkedin.com/in/mahmut-can-conger/" target="blank">
      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profilim"/>
    </a>
   <a href="mailto:mahmutconger@gmail.com">
